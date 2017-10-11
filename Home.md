@@ -4,3 +4,6 @@
 * CoAPS support based on https://www.npmjs.com/package/tradfri-coapdtls
 * Check yarn packet manager
 * Websocket support
+* Implement missing features in ExposedThing
+  - Listener Support
+  - Obersvable Support
