@@ -6,4 +6,4 @@
 * Websocket support
 * Implement missing features in ExposedThing
   - Listener Support
-  - Obersvable Support
+  - Observable Support
